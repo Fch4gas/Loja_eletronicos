@@ -37,4 +37,3 @@ python olap/executar\_olap.py                        # roda tudo e confere estre
 python olap/comparar\_tempos.py 30                   # OLTP x estrela x floco, 30 repetições
 ```
 5. Mineração: `python mineracao/kmeans\_clientes.py` (testa k=2..6 por silhueta; `K=3` força 3 grupos).
-6. 
