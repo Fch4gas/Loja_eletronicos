@@ -1,8 +1,4 @@
-"""Executa todas as consultas de olap/consultas_olap.sql, confere estrela x floco de neve
-e grava os resultados em resultados/olap_resultados.txt (material para o relatorio).
 
-Uso: python olap/executar_olap.py     (variaveis DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD)
-"""
 import os
 import re
 from decimal import Decimal
