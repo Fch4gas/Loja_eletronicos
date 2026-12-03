@@ -1,9 +1,5 @@
 -- ============================================================================
--- OLTP da Loja de Eletronicos (esquema do Hibernate) + dados iniciais realistas.
--- Os dados sao gerados por br.edu.bd2.ecommerce.seed.GeradorDados (semente fixa) e
--- equivalentes aos da carga pelo menu 1 da aplicacao Java (mesmo gerador). Use UM dos dois caminhos:
---   A) este script, em banco com o esquema public VAZIO; ou
---   B) aplicacao Java (menu 1), que cria as tabelas via hbm2ddl e popula o banco.
+-- OLTP da Loja de Eletronicos (esquema do Hibernate) + dados iniciais.
 -- ============================================================================
 BEGIN;
 DO $$ BEGIN
@@ -11,26 +7,7 @@ DO $$ BEGIN
         RAISE EXCEPTION 'O esquema public deve estar vazio para restaurar o OLTP.';
     END IF;
 END $$;
---
--- PostgreSQL database dump
---
 
-
--- Dumped from database version 18.3
--- Dumped by pg_dump version 18.3
-
-
---
--- Name: public; Type: SCHEMA; Schema: -; Owner: -
---
-
-
-
-
-
---
--- Name: categoria; Type: TABLE; Schema: public; Owner: -
---
 
 CREATE TABLE public.categoria (
     id bigint NOT NULL,
